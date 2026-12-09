@@ -1,4 +1,4 @@
-# context-vault
+# context-jotter
 
 A second brain you talk to. Tell Claude what happened and what you need, and it keeps your tasks, people, decisions and ideas filed in plain notes you can read in Obsidian.
 
