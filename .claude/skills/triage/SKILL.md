@@ -14,6 +14,6 @@ For each file in `inbox/` (not `inbox/done/`, not `README.md`):
    - **An idea:** `ideas/YYYY-MM-DD-<slug>.md`.
    - **News about an existing task, person, goal or decision:** update that file and add a log line.
    - **Unclear:** leave it where it is and ask the user about it.
-2. Move the processed file with `git mv` to `inbox/done/YYYY-MM-DD-<name>.md`.
+2. Move the processed file (with `git mv` if this is a git repository) to `inbox/done/YYYY-MM-DD-<name>.md`.
 
-Then run `python3 scripts/dashboard.py`, commit, and give a short summary: what you filed, who needs a follow-up, and anything you left in the inbox.
+Then run `python3 scripts/dashboard.py`, commit if this is a git repository, and give a short summary: what you filed, who needs a follow-up, and anything you left in the inbox.
