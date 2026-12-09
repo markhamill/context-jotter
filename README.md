@@ -4,6 +4,8 @@ You jot it down, Claude files it. A second brain you talk to: tell Claude what h
 
 It's the companion to [agent-sandpit](https://github.com/markhamill/agent-sandpit). The sandpit is a safe place for an AI agent to play; the jotter is what it works on.
 
+![Home.md in Obsidian: focus this week, then live tables of overdue and upcoming tasks](docs/home.png)
+
 I don't manage documents any more. I tell Claude "met Sam at the meetup, wants to see the beta, follow up next week", and Sam's page, the follow-up date and today's agenda are all up to date before I've finished my coffee. Every morning I type "what's on today?" and get a short list of what's overdue, what's due, who I owe a reply to, and the three things that matter most. This repo is that setup with my own business taken out, so you can start your own in about 15 minutes.
 
 > **Please read this first.** This is how I work, shared as a starting point, not a product. You'll be giving an AI agent access to notes about real people, so read [Keeping it safe](#keeping-it-safe) before you put anything real in it. Tested on a Mac only.

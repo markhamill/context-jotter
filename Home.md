@@ -1,5 +1,3 @@
-# Home
-
 ## Focus this week
 *Updated 2 Dec 2026 (example: Claude rewrites this for you)*
 

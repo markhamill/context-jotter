@@ -19,7 +19,7 @@ If `context/about-me.md` still says `setup: pending` in its front matter, run se
 
 ## When they give you news
 Update the right file straight away. Don't ask permission to record facts.
-- **Tasks** (`tasks/T<nn>-<slug>.md`): change `status` (`not-started`, `in-progress`, `waiting`, `done`, `dropped`), set `updated:` to today and add one dated line under `## Log`. Set `due:` (YYYY-MM-DD) when a date is agreed. New tasks take the next free ID (T07, T08 and so on) and the front matter in `templates/task.md`.
+- **Tasks** (`tasks/T<nn>-<slug>.md`): change `status` (`not-started`, `in-progress`, `waiting`, `done`, `dropped`), set `updated:` to today and add one dated line under `## Log`. Set `due:` (YYYY-MM-DD) when a date is agreed. New tasks take the next free ID (T08, T09 and so on) and the front matter in `templates/task.md`.
 - **Decisions** (`decisions/D<nn>-<slug>.md`): open questions that block other work. When they decide, set `status: decided`, fill in `## Decision`, and create or update any tasks that follow.
 - **People** (`people/<firstname-lastname>.md`): anyone they meet or work with. Update `last_contact`, `next_action` and `next_action_date`, and log what was said. Rules in `people/README.md`.
 - **Goals** (`goals/G<nn>-<slug>.md`): outcomes with a measure and a date. Update them when news changes them and flag any at risk in briefings.
